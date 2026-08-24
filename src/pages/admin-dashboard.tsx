@@ -16,16 +16,11 @@ import {
   TrendingUp,
   TrendingDown,
   Activity,
-  UserPlus,
   Clock,
-  CheckCircle2,
-  XCircle,
   ChevronRight,
   Search,
-  Filter,
   MoreVertical,
   Star,
-  AlertCircle,
 } from 'lucide-react';
 import { getStoredUser, clearAuth, type AuthUser } from '../lib/auth';
 import icon from '../assets/icon.png';

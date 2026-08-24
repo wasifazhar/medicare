@@ -3,7 +3,7 @@ import { Link, NavLink, useNavigate, useLocation } from 'react-router-dom';
 import {
   LayoutDashboard, Users, CalendarCheck, Pill, FileBarChart,
   UserCircle, LogOut, Menu, X, Bell, Clock, ChevronRight,
-  TrendingUp, Heart, Stethoscope, Activity, Star, MoreVertical,
+  TrendingUp, Stethoscope, Star,
 } from 'lucide-react';
 import { getStoredUser, clearAuth, type AuthUser } from '../lib/auth';
 import icon from '../assets/icon.png';
